@@ -27,23 +27,23 @@ All interactions are classified using the **Leontis–Westhof** geometric nomenc
 | [[Background]] | BPSEQ format, extended BPSEQ, and Leontis–Westhof nomenclature |
 | [[Glossary]] | Definitions of the terms used in the Wiki |
 | [[Architecture]] | Package structure and component overview |
-| [[Getting Started|Getting-Started]] | Prerequisites, build instructions, and adding as a dependency |
-| [[Quick Start]] | Code examples to get running immediately, with or without a reference structure |
+| [Getting Started](Getting-Started) | Prerequisites, build instructions, and adding as a dependency |
+| [Quick Start](Quick-Start) | Code examples to get running immediately, with or without a reference structure |
 | [[Examples]] | Complete recipes with real output: the seven tools, references, files, streams, offline use, logging |
-| [[Core API]] | Full reference for all public classes and methods |
-| [[Enriched Model]] | The enriched model returned by `parse` and `parseLocal`, and how to read it |
-| [[Reference Sequence]] | Aligning the positions to an mmCIF or PDB reference: cases, tools, unmodelled and modified residues |
-| [[Numbering and Identifiers]] | Positions, author and label numbers and chains, and what each tool reports |
-| [[Migration Guide]] | From the `boolean` API to `OutputFormat`, and the changes in behaviour |
-| [[Supported Input Formats]] | Format details and examples for each of the seven tools |
-| [[Output Formats]] | Canonical BPSEQ, extended BPSEQ, JSON and RNAML output structure |
-| [[JSON Export]] | How to read the JSON document (schema 0.4.0) |
-| [[RNAML Export]] | Structure of the RNAML document (mapping 0.3.0) |
+| [Core API](Core-API) | Full reference for all public classes and methods |
+| [Enriched Model](Enriched-Model) | The enriched model returned by `parse` and `parseLocal`, and how to read it |
+| [Reference Sequence](Reference-Sequence) | Aligning the positions to an mmCIF or PDB reference: cases, tools, unmodelled and modified residues |
+| [Numbering and Identifiers](Numbering-and-Identifiers) | Positions, author and label numbers and chains, and what each tool reports |
+| [Migration Guide](Migration-Guide) | From the `boolean` API to `OutputFormat`, and the changes in behaviour |
+| [Supported Input Formats](Supported-Input-Formats) | Format details and examples for each of the seven tools |
+| [Output Formats](Output-Formats) | Canonical BPSEQ, extended BPSEQ, JSON and RNAML output structure |
+| [JSON Export](JSON-Export) | How to read the JSON document (schema 0.4.0) |
+| [RNAML Export](RNAML-Export) | Structure of the RNAML document (mapping 0.3.0) |
 | [[Auto-Detection]] | How tool type auto-detection works |
 | [[Logging]] | Configuring SLF4J / Logback |
-| [[Error Handling]] | Exception types and common causes |
-| [[Running Tests]] | Running the test suite |
-| [[Advanced Usage]] | Streams, reference structures, programmatic construction, custom exporters |
+| [Error Handling](Error-Handling) | Exception types and common causes |
+| [Running Tests](Running-Tests) | Running the test suite |
+| [Advanced Usage](Advanced-Usage) | Streams, reference structures, programmatic construction, custom exporters |
 | [[Troubleshooting]] | Common issues and solutions |
-| [[Known Limitations]] | What the library does not do, and what to do about it |
+| [Known Limitations](Known-Limitations) | What the library does not do, and what to do about it |
 | [[FAQ]] | Short answers to common questions |
