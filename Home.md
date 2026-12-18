@@ -27,7 +27,7 @@ All interactions are classified using the **Leontis–Westhof** geometric nomenc
 | [[Background]] | BPSEQ format, extended BPSEQ, and Leontis–Westhof nomenclature |
 | [[Glossary]] | Definitions of the terms used in the Wiki |
 | [[Architecture]] | Package structure and component overview |
-| [[Getting Started]] | Prerequisites, build instructions, and adding as a dependency |
+| [[Getting Started|Getting-Started]] | Prerequisites, build instructions, and adding as a dependency |
 | [[Quick Start]] | Code examples to get running immediately, with or without a reference structure |
 | [[Examples]] | Complete recipes with real output: the seven tools, references, files, streams, offline use, logging |
 | [[Core API]] | Full reference for all public classes and methods |
