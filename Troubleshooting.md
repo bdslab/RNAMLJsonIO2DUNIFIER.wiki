@@ -54,7 +54,7 @@ A pair is discarded, with a `WARN` log, when one of its residues cannot be found
  
 ## Pairs on the wrong residues with a Barnaba file of a compacted structure
 
-The output of Barnaba for a PDB file that was compacted before running it has the indexes of the compacted file, not the author numbers. Without the `# residue-map` lines the index is read as the author number, and the pairs of a reference with insertion codes can end up on other residues, with `WARN` messages that say that the tool and the reference letters differ at a position. Keep the `# residue-map` lines; see [[Known Limitations]].
+This happens only if you renumbered the PDB file yourself before running Barnaba. The output then has the indexes of the compacted file, not the author numbers. Without the `# residue-map` lines the index is read as the author number, and the pairs of a reference with insertion codes can end up on other residues, with `WARN` messages that say that the tool and the reference letters differ at a position. Keep the `# residue-map` lines, or run Barnaba on the PDB file as it is; see [[Known Limitations]].
 
 ---
 
