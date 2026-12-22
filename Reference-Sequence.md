@@ -80,7 +80,7 @@ The tool numbers are matched with the reference residues in one of three ways, c
 | Tool | Key used | Chain check |
 |------|----------|-------------|
 | FR3D | The author number and the insertion code (the text format gives the code, the JSON format does not) | Text format: yes. JSON format: no (it gives the chain only in the file header) |
-| RNAview | The compacted index, checked against the author number | Yes: the chain printed is equal to `authChainId` or is its last part |
+| RNAview | The compacted index, checked against the author number | Yes: the chain printed is equal to `authChainId` ignoring the case (RNAview writes `V` for `v`), or is its last part |
 | mc-annotate | The author number and the insertion code | Yes |
 | Barnaba | The author number (the index of the residue, or the number of the residue map) and the insertion code of the residue map, if any | No (Barnaba does not report the chain) |
 | bpnet | The compacted index, checked against the author number | Yes: equal to `authChainId` |
@@ -102,7 +102,7 @@ The nucleotide letter that the tool reports for a pair is kept. If it is A, C, G
 | x3dna-DSSR | Yes (`^X` after the number, as in `A.C190^A`) | Yes | Yes | Author number and insertion code |
 | mc-annotate | Yes (`.X` after the number, as in `A190.A`) | Yes | Yes | Author number and insertion code |
 | Barnaba | Only with `# residue-map` lines | No | Yes | Author number and insertion code |
-| RNAview | No | Yes (it can be shortened) | Yes | Compacted index |
+| RNAview | No | Yes (upper case; it can be shortened) | Yes | Compacted index |
 | bpnet | No (its insertion code column is always `?` and is not stored) | Yes | Yes | Compacted index |
 | RNApolis | No | No | No | Modelled flags |
 
@@ -247,7 +247,7 @@ RNAview and bpnet do not use the insertion code to find the residue: the compact
 A pair is discarded, with a `WARN` that names the reason, when one of its residues:
  
 - has no identity or no author number in the tool output;
-- has an author chain that is not accepted for `authChainId`, for the tools that report the chain: it must be equal to `authChainId`, and for RNAview it can also be the last part of it;
+- has an author chain that is not accepted for `authChainId`, for the tools that report the chain: it must be equal to `authChainId`, and for RNAview the comparison ignores the case and the chain can also be the last part of it;
 - is not a modelled residue of the reference with that number and insertion code (it does not exist or it has no coordinates), exists only with an insertion code, or, for a tool that does not report the codes, has a number that is ambiguous in the reference;
 - for RNAview and bpnet, is at a position outside the residues with coordinates of the chain, or has an author number different from the one of the reference at that position;
 - for RNApolis, is at a position outside the sequence.
