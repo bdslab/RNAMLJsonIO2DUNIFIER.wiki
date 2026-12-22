@@ -29,7 +29,7 @@ A residue is written `name_index_chain`. A name of more than one character (for 
 # residue-map 19 18
 ```
 
-With the map lines, the index only links the lines of the file, the author number and the insertion code come from the map, and the structure reports the insertion codes. Without any map line the index of a residue is read as its author number. A map with a malformed line, an index that appears twice, or a residue index with no entry makes the parser throw a `ParseException`. A map line also makes the file recognisable by [[Auto-Detection]] when the `# sequence` line is beyond the first 4 096 bytes. See [[Known Limitations]] for the output of a compacted file without a map.
+With the map lines, the index only links the lines of the file, the author number and the insertion code come from the map, and the structure reports the insertion codes. Without any map line the index of a residue is read as its author number. A map with a malformed line, an index that appears twice, or a residue index with no entry makes the parser throw a `ParseException`. A map line also makes the file recognisable by [[Auto-Detection]] when the `# sequence` line is beyond the first 4 096 bytes. The output of Barnaba for a PDB file that is not renumbered has no map line and is read with the author numbers. See [[Known Limitations]] for the cases of a compacted file without a map and of a file that is not renumbered.
 
 ---
  
