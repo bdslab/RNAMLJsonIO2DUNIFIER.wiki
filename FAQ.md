@@ -39,7 +39,7 @@ Set the level of the logger `org.biojava` to `WARN` in your `logback.xml`. See [
  
 ## How do I process several chains or several models?
  
-Call the method once for each chain, with the tool output of that chain and its `authChainId`; use the `modelNumber` overloads to select the model of the reference. See [[Core API]] and [[Known Limitations]].
+This version handles structures with a single chain; support for several chains is planned for a future version. For now, annotate each chain on its own and call the method once for each chain, with the tool output of that chain and its `authChainId`; use the `modelNumber` overloads to select the model of the reference. See [[Core API]] and [[Known Limitations]].
  
 ## How do I move from the `boolean` to `OutputFormat`?
  
