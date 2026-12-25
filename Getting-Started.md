@@ -40,7 +40,7 @@ To skip tests during the build:
 mvn clean install -DskipTests
 ```
  
-The compiled JAR will be placed in `target/rna2d-unifier-0.0.1.jar`.
+The compiled JAR will be placed in `target/rna2d-unifier-1.0.0.jar`.
  
 ---
  
