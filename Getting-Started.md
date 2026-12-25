@@ -52,7 +52,7 @@ After installing locally, add the following to your project's `pom.xml`:
 <dependency>
     <groupId>it.unicam.cs.bdslab</groupId>
     <artifactId>rna2d-unifier</artifactId>
-    <version>0.0.1</version>
+    <version>1.0.0</version>
 </dependency>
 ```
  
