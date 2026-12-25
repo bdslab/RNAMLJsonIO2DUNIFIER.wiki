@@ -1,6 +1,6 @@
 # RNA2DUnifier Wiki
  
-> **Version:** 0.0.1 · **Java:** 21 · **Build system:** Maven
+> **Version:** 1.0.0 · **Java:** 21 · **Build system:** Maven
  
 **RNA2DUnifier** is a Java library that reads the output of several RNA secondary structure analysis tools and converts it into a single, unified representation, available as **canonical BPSEQ**, **extended BPSEQ**, **JSON** and **RNAML**. When a reference structure (an mmCIF or PDB file) is given, the residues are indexed by their position in the full sequence of the reference chain. This allows downstream tools and pipelines to work with a consistent representation regardless of which tool produced the original annotation.
  
